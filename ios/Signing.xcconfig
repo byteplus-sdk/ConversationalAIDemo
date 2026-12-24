@@ -1,0 +1,12 @@
+// Shared QA signing defaults. Developers can override these locally.
+CONVAI_DEVELOPMENT_TEAM = 25P4PDJJGG
+CONVAI_APP_BUNDLE_IDENTIFIER = com.byteplus.voicechatdemo.qa
+// Pin the regenerated QA profiles to avoid selecting the older app profile.
+CONVAI_APP_PROVISIONING_PROFILE = c2d42e65-4154-473c-ae50-fe0b1a3b1d4c
+CONVAI_BROADCAST_PROVISIONING_PROFILE = 92345729-4f64-4c4c-aec2-23ec87a140ee
+CONVAI_DISTRIBUTION_SIGNING_IDENTITY = 414E4AEBC91A29C93DFE724A9E794FFC7AC3592A
+RTC_SCREEN_SHARE_APP_GROUP = group.$(CONVAI_APP_BUNDLE_IDENTIFIER)
+RTC_SCREEN_SHARE_EXTENSION_BUNDLE_ID = $(CONVAI_APP_BUNDLE_IDENTIFIER).BroadcastUpload
+
+// Optional and gitignored; applied to both Debug and Release configurations.
+#include? "Signing.local.xcconfig"

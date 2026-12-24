@@ -1,0 +1,886 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5207E3430B390EDF3324DE3B /* Pods_ConversationalAIDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CD10E7643677D208038CDE6E /* Pods_ConversationalAIDemo.framework */; };
+		7C1A4D8C3A8F4C7B91E20001 /* BroadcastUpload.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 7C1A4D8C3A8F4C7B91E20003 /* BroadcastUpload.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7C1A4D8C3A8F4C7B91E2000E /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1A4D8C3A8F4C7B91E2000F /* SampleHandler.swift */; };
+		A661DA102026111600000002 /* test_results.txt in Resources */ = {isa = PBXBuildFile; fileRef = A661DA102026111600000001 /* test_results.txt */; };
+		A661DA102026111800000102 /* ScreenBroadcastRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A661DA102026111800000101 /* ScreenBroadcastRequest.swift */; };
+		A661DA102026120900000102 /* MainQueueCompatibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = A661DA102026120900000101 /* MainQueueCompatibility.swift */; };
+		DB206B39A1A73845709B70A6 /* Pods_BroadcastUpload.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0E9E6643B15ACEE2DB16C38D /* Pods_BroadcastUpload.framework */; };
+		F196A4056D888020B5C93FC6 /* Pods_ConversationalAIDemoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 358BA42CFAA9AEB1FFB6BED0 /* Pods_ConversationalAIDemoTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2BBE400B3092FFEA00DCB20B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2BBE3FF23092FFE900DCB20B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BBE3FF93092FFE900DCB20B;
+			remoteInfo = ConversationalAIDemo;
+		};
+		2BBE40153092FFEA00DCB20B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2BBE3FF23092FFE900DCB20B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BBE3FF93092FFE900DCB20B;
+			remoteInfo = ConversationalAIDemo;
+		};
+		7C1A4D8C3A8F4C7B91E20002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2BBE3FF23092FFE900DCB20B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C1A4D8C3A8F4C7B91E20007;
+			remoteInfo = BroadcastUpload;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7C1A4D8C3A8F4C7B91E20005 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7C1A4D8C3A8F4C7B91E20001 /* BroadcastUpload.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0E9E6643B15ACEE2DB16C38D /* Pods_BroadcastUpload.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BroadcastUpload.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		11DDD28C8B4D81773B0B5122 /* Pods-ConversationalAIDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ConversationalAIDemo.release.xcconfig"; path = "Target Support Files/Pods-ConversationalAIDemo/Pods-ConversationalAIDemo.release.xcconfig"; sourceTree = "<group>"; };
+		1738162B4572575BBC56E6F0 /* Pods-ConversationalAIDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ConversationalAIDemo.debug.xcconfig"; path = "Target Support Files/Pods-ConversationalAIDemo/Pods-ConversationalAIDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		22FD6CC20120593111B07334 /* Pods-BroadcastUpload.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BroadcastUpload.release.xcconfig"; path = "Target Support Files/Pods-BroadcastUpload/Pods-BroadcastUpload.release.xcconfig"; sourceTree = "<group>"; };
+		2BBE3FFA3092FFE900DCB20B /* ConversationalAIDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ConversationalAIDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BBE400A3092FFEA00DCB20B /* ConversationalAIDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConversationalAIDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BBE40143092FFEA00DCB20B /* ConversationalAIDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConversationalAIDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		31B37C12731E99CEC20B0BCA /* Pods-ConversationalAIDemoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ConversationalAIDemoTests.debug.xcconfig"; path = "Target Support Files/Pods-ConversationalAIDemoTests/Pods-ConversationalAIDemoTests.debug.xcconfig"; sourceTree = "<group>"; };
+		358BA42CFAA9AEB1FFB6BED0 /* Pods_ConversationalAIDemoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ConversationalAIDemoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C1A4D8C3A8F4C7B91E20003 /* BroadcastUpload.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BroadcastUpload.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C1A4D8C3A8F4C7B91E2000F /* SampleHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleHandler.swift; sourceTree = "<group>"; };
+		7C1A4D8C3A8F4C7B91E20010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C1A4D8C3A8F4C7B91E20011 /* BroadcastUpload.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BroadcastUpload.entitlements; sourceTree = "<group>"; };
+		A661DA102026111100000001 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		A661DA102026111600000001 /* test_results.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_results.txt; sourceTree = "<group>"; };
+		A661DA102026111800000101 /* ScreenBroadcastRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScreenBroadcastRequest.swift; path = ConversationalAIDemo/Calling/ScreenBroadcastRequest.swift; sourceTree = SOURCE_ROOT; };
+		A661DA102026120900000101 /* MainQueueCompatibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainQueueCompatibility.swift; path = ConversationalAIDemo/Calling/MainQueueCompatibility.swift; sourceTree = SOURCE_ROOT; };
+		CD10E7643677D208038CDE6E /* Pods_ConversationalAIDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ConversationalAIDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF78D691FAF26AF320C53F78 /* Pods-BroadcastUpload.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BroadcastUpload.debug.xcconfig"; path = "Target Support Files/Pods-BroadcastUpload/Pods-BroadcastUpload.debug.xcconfig"; sourceTree = "<group>"; };
+		F31FDF292DB8C67876F93C93 /* Pods-ConversationalAIDemoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ConversationalAIDemoTests.release.xcconfig"; path = "Target Support Files/Pods-ConversationalAIDemoTests/Pods-ConversationalAIDemoTests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2BBE3FFC3092FFE900DCB20B /* ConversationalAIDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ConversationalAIDemo;
+			sourceTree = "<group>";
+		};
+		2BBE400D3092FFEA00DCB20B /* ConversationalAIDemoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ConversationalAIDemoTests;
+			sourceTree = "<group>";
+		};
+		2BBE40173092FFEA00DCB20B /* ConversationalAIDemoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ConversationalAIDemoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2BBE3FF73092FFE900DCB20B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5207E3430B390EDF3324DE3B /* Pods_ConversationalAIDemo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BBE40073092FFEA00DCB20B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F196A4056D888020B5C93FC6 /* Pods_ConversationalAIDemoTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BBE40113092FFEA00DCB20B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C1A4D8C3A8F4C7B91E20006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB206B39A1A73845709B70A6 /* Pods_BroadcastUpload.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2BBE3FF13092FFE900DCB20B = {
+			isa = PBXGroup;
+			children = (
+				A661DA102026111100000001 /* Signing.xcconfig */,
+				A661DA102026111600000001 /* test_results.txt */,
+				2BBE3FFC3092FFE900DCB20B /* ConversationalAIDemo */,
+				2BBE400D3092FFEA00DCB20B /* ConversationalAIDemoTests */,
+				2BBE40173092FFEA00DCB20B /* ConversationalAIDemoUITests */,
+				7C1A4D8C3A8F4C7B91E20004 /* BroadcastUpload */,
+				2BBE3FFB3092FFE900DCB20B /* Products */,
+				7B009435E1E8D23527096567 /* Pods */,
+				5E77F2C57210B32E9555C6F1 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		2BBE3FFB3092FFE900DCB20B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2BBE3FFA3092FFE900DCB20B /* ConversationalAIDemo.app */,
+				2BBE400A3092FFEA00DCB20B /* ConversationalAIDemoTests.xctest */,
+				2BBE40143092FFEA00DCB20B /* ConversationalAIDemoUITests.xctest */,
+				7C1A4D8C3A8F4C7B91E20003 /* BroadcastUpload.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5E77F2C57210B32E9555C6F1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CD10E7643677D208038CDE6E /* Pods_ConversationalAIDemo.framework */,
+				358BA42CFAA9AEB1FFB6BED0 /* Pods_ConversationalAIDemoTests.framework */,
+				0E9E6643B15ACEE2DB16C38D /* Pods_BroadcastUpload.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7B009435E1E8D23527096567 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				1738162B4572575BBC56E6F0 /* Pods-ConversationalAIDemo.debug.xcconfig */,
+				11DDD28C8B4D81773B0B5122 /* Pods-ConversationalAIDemo.release.xcconfig */,
+				31B37C12731E99CEC20B0BCA /* Pods-ConversationalAIDemoTests.debug.xcconfig */,
+				F31FDF292DB8C67876F93C93 /* Pods-ConversationalAIDemoTests.release.xcconfig */,
+				CF78D691FAF26AF320C53F78 /* Pods-BroadcastUpload.debug.xcconfig */,
+				22FD6CC20120593111B07334 /* Pods-BroadcastUpload.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		7C1A4D8C3A8F4C7B91E20004 /* BroadcastUpload */ = {
+			isa = PBXGroup;
+			children = (
+				7C1A4D8C3A8F4C7B91E2000F /* SampleHandler.swift */,
+				A661DA102026111800000101 /* ScreenBroadcastRequest.swift */,
+				A661DA102026120900000101 /* MainQueueCompatibility.swift */,
+				7C1A4D8C3A8F4C7B91E20010 /* Info.plist */,
+				7C1A4D8C3A8F4C7B91E20011 /* BroadcastUpload.entitlements */,
+			);
+			path = BroadcastUpload;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2BBE3FF93092FFE900DCB20B /* ConversationalAIDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BBE401E3092FFEA00DCB20B /* Build configuration list for PBXNativeTarget "ConversationalAIDemo" */;
+			buildPhases = (
+				F87ED7D31A9507FDB8A8426D /* [CP] Check Pods Manifest.lock */,
+				2BBE3FF63092FFE900DCB20B /* Sources */,
+				2BBE3FF73092FFE900DCB20B /* Frameworks */,
+				2BBE3FF83092FFE900DCB20B /* Resources */,
+				7C1A4D8C3A8F4C7B91E20005 /* Embed App Extensions */,
+				9CB1B30EA508B7B309B1AB1B /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7C1A4D8C3A8F4C7B91E2000A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2BBE3FFC3092FFE900DCB20B /* ConversationalAIDemo */,
+			);
+			name = ConversationalAIDemo;
+			productName = ConversationalAIDemo;
+			productReference = 2BBE3FFA3092FFE900DCB20B /* ConversationalAIDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2BBE40093092FFEA00DCB20B /* ConversationalAIDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BBE40213092FFEA00DCB20B /* Build configuration list for PBXNativeTarget "ConversationalAIDemoTests" */;
+			buildPhases = (
+				06AC090718F5825C001CBB33 /* [CP] Check Pods Manifest.lock */,
+				2BBE40063092FFEA00DCB20B /* Sources */,
+				2BBE40073092FFEA00DCB20B /* Frameworks */,
+				2BBE40083092FFEA00DCB20B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BBE400C3092FFEA00DCB20B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2BBE400D3092FFEA00DCB20B /* ConversationalAIDemoTests */,
+			);
+			name = ConversationalAIDemoTests;
+			productName = ConversationalAIDemoTests;
+			productReference = 2BBE400A3092FFEA00DCB20B /* ConversationalAIDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2BBE40133092FFEA00DCB20B /* ConversationalAIDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BBE40243092FFEA00DCB20B /* Build configuration list for PBXNativeTarget "ConversationalAIDemoUITests" */;
+			buildPhases = (
+				2BBE40103092FFEA00DCB20B /* Sources */,
+				2BBE40113092FFEA00DCB20B /* Frameworks */,
+				2BBE40123092FFEA00DCB20B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BBE40163092FFEA00DCB20B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2BBE40173092FFEA00DCB20B /* ConversationalAIDemoUITests */,
+			);
+			name = ConversationalAIDemoUITests;
+			productName = ConversationalAIDemoUITests;
+			productReference = 2BBE40143092FFEA00DCB20B /* ConversationalAIDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7C1A4D8C3A8F4C7B91E20007 /* BroadcastUpload */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C1A4D8C3A8F4C7B91E2000D /* Build configuration list for PBXNativeTarget "BroadcastUpload" */;
+			buildPhases = (
+				25316EB57950AEFD3444E544 /* [CP] Check Pods Manifest.lock */,
+				7C1A4D8C3A8F4C7B91E20009 /* Sources */,
+				7C1A4D8C3A8F4C7B91E20006 /* Frameworks */,
+				7C1A4D8C3A8F4C7B91E20008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BroadcastUpload;
+			productName = BroadcastUpload;
+			productReference = 7C1A4D8C3A8F4C7B91E20003 /* BroadcastUpload.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2BBE3FF23092FFE900DCB20B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					2BBE3FF93092FFE900DCB20B = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					2BBE40093092FFEA00DCB20B = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 2BBE3FF93092FFE900DCB20B;
+					};
+					2BBE40133092FFEA00DCB20B = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 2BBE3FF93092FFE900DCB20B;
+					};
+					7C1A4D8C3A8F4C7B91E20007 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 2BBE3FF53092FFE900DCB20B /* Build configuration list for PBXProject "ConversationalAIDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2BBE3FF13092FFE900DCB20B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2BBE3FFB3092FFE900DCB20B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2BBE3FF93092FFE900DCB20B /* ConversationalAIDemo */,
+				2BBE40093092FFEA00DCB20B /* ConversationalAIDemoTests */,
+				2BBE40133092FFEA00DCB20B /* ConversationalAIDemoUITests */,
+				7C1A4D8C3A8F4C7B91E20007 /* BroadcastUpload */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2BBE3FF83092FFE900DCB20B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A661DA102026111600000002 /* test_results.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BBE40083092FFEA00DCB20B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BBE40123092FFEA00DCB20B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C1A4D8C3A8F4C7B91E20008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		06AC090718F5825C001CBB33 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ConversationalAIDemoTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		25316EB57950AEFD3444E544 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BroadcastUpload-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9CB1B30EA508B7B309B1AB1B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ConversationalAIDemo/Pods-ConversationalAIDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ConversationalAIDemo/Pods-ConversationalAIDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ConversationalAIDemo/Pods-ConversationalAIDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F87ED7D31A9507FDB8A8426D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ConversationalAIDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2BBE3FF63092FFE900DCB20B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BBE40063092FFEA00DCB20B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BBE40103092FFEA00DCB20B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C1A4D8C3A8F4C7B91E20009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C1A4D8C3A8F4C7B91E2000E /* SampleHandler.swift in Sources */,
+				A661DA102026111800000102 /* ScreenBroadcastRequest.swift in Sources */,
+				A661DA102026120900000102 /* MainQueueCompatibility.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2BBE400C3092FFEA00DCB20B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BBE3FF93092FFE900DCB20B /* ConversationalAIDemo */;
+			targetProxy = 2BBE400B3092FFEA00DCB20B /* PBXContainerItemProxy */;
+		};
+		2BBE40163092FFEA00DCB20B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BBE3FF93092FFE900DCB20B /* ConversationalAIDemo */;
+			targetProxy = 2BBE40153092FFEA00DCB20B /* PBXContainerItemProxy */;
+		};
+		7C1A4D8C3A8F4C7B91E2000A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C1A4D8C3A8F4C7B91E20007 /* BroadcastUpload */;
+			targetProxy = 7C1A4D8C3A8F4C7B91E20002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2BBE401C3092FFEA00DCB20B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A661DA102026111100000001 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2BBE401D3092FFEA00DCB20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A661DA102026111100000001 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2BBE401F3092FFEA00DCB20B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1738162B4572575BBC56E6F0 /* Pods-ConversationalAIDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ConversationalAIDemo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ConversationalAIDemo/Preview Content\"";
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ConversationalAIDemo-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access lets you show your live video in calls.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Use the microphone to talk with the AI assistant.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CONVAI_APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2BBE40203092FFEA00DCB20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 11DDD28C8B4D81773B0B5122 /* Pods-ConversationalAIDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ConversationalAIDemo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "$(CONVAI_DISTRIBUTION_SIGNING_IDENTITY)";
+				"CODE_SIGN_STYLE[sdk=iphoneos*]" = Manual;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "$(CONVAI_APP_PROVISIONING_PROFILE)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ConversationalAIDemo/Preview Content\"";
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ConversationalAIDemo-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access lets you show your live video in calls.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Use the microphone to talk with the AI assistant.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CONVAI_APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2BBE40223092FFEA00DCB20B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 31B37C12731E99CEC20B0BCA /* Pods-ConversationalAIDemoTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CONVAI_APP_BUNDLE_IDENTIFIER)Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ConversationalAIDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ConversationalAIDemo";
+			};
+			name = Debug;
+		};
+		2BBE40233092FFEA00DCB20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F31FDF292DB8C67876F93C93 /* Pods-ConversationalAIDemoTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CONVAI_APP_BUNDLE_IDENTIFIER)Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ConversationalAIDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ConversationalAIDemo";
+			};
+			name = Release;
+		};
+		2BBE40253092FFEA00DCB20B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CONVAI_APP_BUNDLE_IDENTIFIER)UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ConversationalAIDemo;
+			};
+			name = Debug;
+		};
+		2BBE40263092FFEA00DCB20B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(CONVAI_APP_BUNDLE_IDENTIFIER)UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ConversationalAIDemo;
+			};
+			name = Release;
+		};
+		7C1A4D8C3A8F4C7B91E2000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CF78D691FAF26AF320C53F78 /* Pods-BroadcastUpload.debug.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = BroadcastUpload/BroadcastUpload.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastUpload/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RTC_SCREEN_SHARE_EXTENSION_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "BroadcastUpload/BroadcastUpload-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7C1A4D8C3A8F4C7B91E2000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 22FD6CC20120593111B07334 /* Pods-BroadcastUpload.release.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = BroadcastUpload/BroadcastUpload.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "$(CONVAI_DISTRIBUTION_SIGNING_IDENTITY)";
+				"CODE_SIGN_STYLE[sdk=iphoneos*]" = Manual;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "$(CONVAI_BROADCAST_PROVISIONING_PROFILE)";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(CONVAI_DEVELOPMENT_TEAM)";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BroadcastUpload/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RTC_SCREEN_SHARE_EXTENSION_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "BroadcastUpload/BroadcastUpload-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2BBE3FF53092FFE900DCB20B /* Build configuration list for PBXProject "ConversationalAIDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BBE401C3092FFEA00DCB20B /* Debug */,
+				2BBE401D3092FFEA00DCB20B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2BBE401E3092FFEA00DCB20B /* Build configuration list for PBXNativeTarget "ConversationalAIDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BBE401F3092FFEA00DCB20B /* Debug */,
+				2BBE40203092FFEA00DCB20B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2BBE40213092FFEA00DCB20B /* Build configuration list for PBXNativeTarget "ConversationalAIDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BBE40223092FFEA00DCB20B /* Debug */,
+				2BBE40233092FFEA00DCB20B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2BBE40243092FFEA00DCB20B /* Build configuration list for PBXNativeTarget "ConversationalAIDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BBE40253092FFEA00DCB20B /* Debug */,
+				2BBE40263092FFEA00DCB20B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7C1A4D8C3A8F4C7B91E2000D /* Build configuration list for PBXNativeTarget "BroadcastUpload" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C1A4D8C3A8F4C7B91E2000B /* Debug */,
+				7C1A4D8C3A8F4C7B91E2000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2BBE3FF23092FFE900DCB20B /* Project object */;
+}

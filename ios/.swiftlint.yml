@@ -1,0 +1,97 @@
+# LinkedIn Swift style guide. Layout is also checked by Xcode's swift-format.
+included:
+  - ios/ConversationalAIDemo
+  - ios/BroadcastUpload
+  - ios/ConversationalAIDemoTests
+  - ios/ConversationalAIDemoUITests
+excluded:
+  - ios/Pods
+
+# Use guide-related rules, not unrelated default size/complexity limits.
+only_rules:
+  - class_delegate_protocol
+  - closure_parameter_position
+  - colon
+  - comma
+  - comment_spacing
+  - computed_accessors_order
+  - control_statement
+  - custom_rules
+  - empty_parameters
+  - empty_parentheses_with_trailing_closure
+  - force_cast
+  - force_try
+  - force_unwrapping
+  - identifier_name
+  - implicitly_unwrapped_optional
+  - invalid_swiftlint_command
+  - leading_whitespace
+  - line_length
+  - mark
+  - modifier_order
+  - no_space_in_method_call
+  - protocol_property_accessors_order
+  - redundant_discardable_let
+  - redundant_set_access_control
+  - redundant_void_return
+  - return_arrow_whitespace
+  - shorthand_optional_binding
+  - superfluous_disable_command
+  - switch_case_alignment
+  - syntactic_sugar
+  - trailing_newline
+  - trailing_semicolon
+  - trailing_whitespace
+  - type_name
+  - unneeded_break_in_switch
+  - unowned_variable_capture
+  - unused_closure_parameter
+  - unused_optional_binding
+  - vertical_whitespace
+  - void_return
+
+line_length:
+  warning: 160
+  error: 160
+  ignores_comments: false
+  ignores_urls: false
+identifier_name:
+  excluded: [id]
+  max_length:
+    warning: 100
+    error: 120
+type_name:
+  excluded: [ID]
+  max_length:
+    warning: 100
+    error: 120
+trailing_whitespace:
+  ignores_literals: true
+  ignores_comments: false
+
+custom_rules:
+  block_documentation:
+    name: Block Documentation
+    regex: '^[ \t]*///'
+    match_kinds: [doccomment]
+    message: 'Use /** ... */ documentation comments (LinkedIn 4.1.2).'
+  multiline_guard:
+    name: Multiline Guard
+    regex: '\bguard(?=[^\n]*\belse[ \t]*\{[^\n}]+\})'
+    match_kinds: [keyword]
+    message: 'Put the guard exit on its own line (LinkedIn 3.11.7).'
+  no_labeled_break:
+    name: No Labeled Break
+    regex: '\bbreak(?=[ \t]+[A-Za-z_][A-Za-z_0-9]*)'
+    match_kinds: [keyword]
+    message: 'Avoid labeled breaks (LinkedIn 3.1.7).'
+  no_unowned_reference:
+    name: No Unowned Reference
+    regex: '\bunowned\b'
+    match_kinds: [keyword]
+    message: 'Use weak references instead of unowned (LinkedIn 3.5.4).'
+  mark_spacing:
+    name: MARK Spacing
+    regex: '// MARK:[^\n]*\n(?=[ \t]*\S)'
+    match_kinds: [comment]
+    message: 'Leave a blank line after MARK comments (LinkedIn 4.2.3).'

@@ -1,0 +1,26 @@
+PODS:
+  - BytePlusRTC (3.60.103.6100):
+    - BytePlusRTC/Core (= 3.60.103.6100)
+    - BytePlusRTC/CVByteNN (= 3.60.103.6100)
+    - BytePlusRTC/RealXBase (= 3.60.103.6100)
+    - BytePlusRTC/RTCFFmpeg (= 3.60.103.6100)
+  - BytePlusRTC/Core (3.60.103.6100)
+  - BytePlusRTC/CVByteNN (3.60.103.6100)
+  - BytePlusRTC/RealXBase (3.60.103.6100)
+  - BytePlusRTC/RTCFFmpeg (3.60.103.6100)
+  - BytePlusRTC/ScreenCapture (3.60.103.6100)
+
+DEPENDENCIES:
+  - BytePlusRTC (= 3.60.103.6100)
+  - BytePlusRTC/ScreenCapture (= 3.60.103.6100)
+
+SPEC REPOS:
+  https://github.com/byteplus-sdk/byteplus-specs.git:
+    - BytePlusRTC
+
+SPEC CHECKSUMS:
+  BytePlusRTC: ca5a5dabbd6817000f504537180434b7f9425f39
+
+PODFILE CHECKSUM: b368ae02ab6386e4e5a00260ab46d7dda66f4fbd
+
+COCOAPODS: 1.13.0

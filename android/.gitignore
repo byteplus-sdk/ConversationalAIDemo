@@ -1,0 +1,26 @@
+# Generated output and caches in the root project and modules.
+**/.gradle/
+**/.kotlin/
+**/build/
+**/.externalNativeBuild/
+**/.cxx/
+
+# IDE state and machine-specific configuration.
+**/.idea/
+*.iml
+**/local.properties
+.dbg/
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local signing credentials and exported packages.
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+
+app/src/main/assets/voicechat-config.json
+.DS_Store

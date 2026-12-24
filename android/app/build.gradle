@@ -1,0 +1,122 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'jacoco'
+}
+
+android {
+    namespace 'com.byteplus.voicechatdemo'
+    compileSdk 35
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    defaultConfig {
+        applicationId 'com.byteplus.voicechatdemo'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'com.byteplus:BytePlusRTC:3.60.108.2900'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'io.mockk:mockk:1.13.13'
+    testImplementation 'org.json:json:20240303'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
+}
+
+jacoco {
+    toolVersion = '0.8.12'
+}
+
+tasks.withType(Test).configureEach {
+    jacoco.excludes = ['jdk.internal.*']
+}
+
+tasks.register('jacocoTestReport', JacocoReport) {
+    dependsOn 'testDebugUnitTest'
+    executionData file("$buildDir/jacoco/testDebugUnitTest.exec")
+    sourceDirectories.from files('src/main/java')
+    classDirectories.from fileTree("$buildDir/tmp/kotlin-classes/debug") {
+        include 'com/byteplus/voicechatdemo/**/*.class'
+        exclude '**/R.class', '**/R$*.class', '**/BuildConfig.class'
+    }
+    reports {
+        xml.required = true
+        html.required = true
+        csv.required = true
+    }
+}
+
+tasks.register('verifyPureLogicCoverage') {
+    dependsOn 'jacocoTestReport'
+    doLast {
+        // Keep the full-file report intact; gate only the explicitly tested pure logic.
+        def targets = [
+            'config/AppSettings': ['selectCharacter', 'asrLanguage', 'ttsLanguage', 'copy', 'toJson'],
+            'config/AppSettings$Companion': ['isOtherLanguage', 'languageFor', 'fromJson'],
+            'config/TtsVoices': ['groups', 'options', 'voices', 'id'],
+            'session/AgentController': ['modelEndpoint', 'visionEnabled', 'start', 'asr', 'tts',
+                'validateCustomLlmUrl', 'gatewayParams', 'gatewayObject', 'putGatewayNumber',
+                'avatar', 'selectedAvatar', 'phrase', 'base'],
+            'session/RtcController': ['createSession', 'resetForCall'],
+            'session/SessionBackend': ['redactSecrets'],
+            'session/SessionController': ['isAgentUser', 'parseBinaryMessage', 'parseSubtitles'],
+            'ui/HomeScreen': ['adjacentHomeCharacter'],
+            'ui/SettingsScreen': ['agentConfigChanged'],
+            'ui/ModelSettingsScreen': ['isArkModel', 'supportsLlmTools', 'llmGroup', 'asrGroup'],
+        ]
+        def parser = new XmlSlurper(false, false)
+        parser.setFeature('http://apache.org/xml/features/disallow-doctype-decl', false)
+        parser.setFeature('http://xml.org/sax/features/external-general-entities', false)
+        parser.setFeature('http://xml.org/sax/features/external-parameter-entities', false)
+        parser.setFeature('http://apache.org/xml/features/nonvalidating/load-external-dtd', false)
+        def report = parser.parse(file("$buildDir/reports/jacoco/jacocoTestReport/jacocoTestReport.xml"))
+        long covered = 0
+        long missed = 0
+        targets.each { className, methods ->
+            long classCovered = 0
+            long classMissed = 0
+            def counters = report.package.class.findAll {
+                it.@name.text() == "com/byteplus/voicechatdemo/$className"
+            }.method.findAll { methods.contains(it.@name.text()) }.counter.findAll {
+                it.@type.text() == 'LINE'
+            }
+            counters.each {
+                classCovered += it.@covered.toLong()
+                classMissed += it.@missed.toLong()
+            }
+            if (classCovered + classMissed == 0) {
+                logger.error("[VoiceChatDemo] No coverage data for $className.")
+                throw new GradleException("No coverage data for $className.")
+            }
+            logger.lifecycle(String.format('[VoiceChatDemo] %s pure logic: %.2f%% (%d/%d lines)',
+                className, 100d * classCovered / (classCovered + classMissed),
+                classCovered, classCovered + classMissed))
+            covered += classCovered
+            missed += classMissed
+        }
+        def ratio = covered / (double) (covered + missed)
+        logger.lifecycle(String.format('[VoiceChatDemo] Overall pure logic coverage: %.2f%%', ratio * 100))
+        if (ratio <= 0.70d) {
+            logger.error('[VoiceChatDemo] Pure logic line coverage must exceed 70%.')
+            throw new GradleException('Pure logic line coverage must exceed 70%.')
+        }
+    }
+}

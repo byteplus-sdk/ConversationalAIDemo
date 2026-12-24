@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>method</key>
+    <string>release-testing</string>
+    <key>signingStyle</key>
+    <string>manual</string>
+    <key>signingCertificate</key>
+    <string>414E4AEBC91A29C93DFE724A9E794FFC7AC3592A</string>
+    <key>provisioningProfiles</key>
+    <dict>
+        <key>com.byteplus.voicechatdemo.qa</key>
+        <string>c2d42e65-4154-473c-ae50-fe0b1a3b1d4c</string>
+        <key>com.byteplus.voicechatdemo.qa.BroadcastUpload</key>
+        <string>92345729-4f64-4c4c-aec2-23ec87a140ee</string>
+    </dict>
+    <key>teamID</key>
+    <string>25P4PDJJGG</string>
+</dict>
+</plist>
