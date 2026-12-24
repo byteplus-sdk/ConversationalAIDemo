@@ -69,10 +69,21 @@ npm run dev
 
 ## Make a call
 
+### Web
 Open the web URL printed in the terminal.
 
 - **Flexible (default)** — Select **Call now**.
 - **Realtime** — Open **Configure**, switch **Cascading Solution** to **End to End Solution**, then select **Apply** and **Call now**.
+
+### Android
+After the proxy service is deployed, use Android Studio to open [android](android) directory and run the project. 
+You need to set the proxy service url to android studio configuration.
+Go to [android/README.md](android/README.md) for more details.
+
+### iOS
+After the proxy service is deployed, use Xcode to open [ios/ConversationalAIDemo.xcodeproj](ios/ConversationalAIDemo.xcodeproj) and run the project. 
+You need to set the proxy service url to xcode configuration.
+Go to [ios/README.md](ios/README.md) for more details.
 
 ## Optional configuration
 

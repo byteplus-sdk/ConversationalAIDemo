@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Public AskEcho agent used by the web demo; its API key stays on the backend. -->
+    <key>CONVAI_WEB_SEARCH_BOT_ID</key>
+    <string>7569837916755592709</string>
+    <key>RTC_SCREEN_SHARE_APP_GROUP</key>
+    <string>$(RTC_SCREEN_SHARE_APP_GROUP)</string>
+    <key>RTC_SCREEN_SHARE_EXTENSION_BUNDLE_ID</key>
+    <string>$(RTC_SCREEN_SHARE_EXTENSION_BUNDLE_ID)</string>
+    <!-- Public inference endpoint IDs keyed by exact model display names. -->
+    <key>CONVAI_MODELARK_ENDPOINTS</key>
+    <dict>
+        <key>Dola-Seed-2.1-turbo&#xFF5C;260628</key>
+        <string>ep-20260910203633-k4sr9</string>
+        <key>Dola-Seed-2.0-pro&#xFF5C;260328</key>
+        <string>ep-20260410174702-jvcxh</string>
+        <key>Dola-Seed-2.0-mini&#xFF5C;260215</key>
+        <string>ep-20260403162025-zhz6w</string>
+    </dict>
+    <!-- Shared GPT-4o/GPT-5.1 gateway. -->
+    <key>CONVAI_GPT_5_1_PROXY_URL</key>
+    <string>https://gpt-i18n.byteintl.net/gpt/openapi/online/v2/crawl</string>
+    <key>CONVAI_GPT_5_1_AUTH_KEY</key>
+    <string>rZQqkuOXto1gUSRofHxCbT8ePtW7G9iN</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Camera access lets you show your live video in calls.</string>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+    </array>
+</dict>
+</plist>
